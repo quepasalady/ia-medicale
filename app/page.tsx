@@ -143,7 +143,7 @@ export default function Home() {
               borderRadius: "24px",
               padding: "10px 16px",
               color: "#ffffff",
-              fontSize: "14px",
+              fontSize: "16px",
               outline: "none"
             }}
             placeholder="Posez votre question..."
