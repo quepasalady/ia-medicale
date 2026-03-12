@@ -8,7 +8,7 @@ interface Message {
 
 export default function Home() {
   const [messages, setMessages] = useState<Message[]>([
-    { role: "assistant", content: "Bonjour Menny, bonjour Nadir, je suis votre assistant médical. Comment puis-je vous aider ?" }
+    { role: "assistant", content: "Bonjour Menadry, je suis votre assistant médical. Comment puis-je vous aider ?" }
   ]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
